@@ -1,6 +1,6 @@
 @font-face {
     font-family: 'Nugugeng';
-    src: url('https://cdn.jsdelivr.net/gh/pureladyjj12-spec/Nugugengfont1@main/Nugugeng.ttf') format('truetype');
+    src: url('https://cdn.jsdelivr.net/gh/pureladyjj12-spec/Nugugengfont1@main/Nugugeng-v1.ttf') format('truetype');
     font-weight: normal;
     font-style: normal;
     font-display: swap;
